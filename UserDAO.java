@@ -1,0 +1,9 @@
+package com.dao;
+
+import com.model.User;
+
+public interface UserDAO {
+
+	boolean registerUser(User user );
+	User userLogin(String email,String password);
+}
